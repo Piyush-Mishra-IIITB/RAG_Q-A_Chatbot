@@ -1,0 +1,21 @@
+# Core
+streamlit>=1.30.0
+python-dotenv>=1.0.0
+os-sys>=0.1.4
+
+# LangChain and its modules
+langchain>=0.1.0
+langchain-chroma>=0.0.19
+langchain-community>=0.0.28
+langchain-groq>=0.0.4
+langchain-huggingface>=0.1.16
+langchain-text-splitters>=0.1.3
+
+# Document loading
+PyPDF2>=3.0.1
+chromadb>=0.3.28
+
+# Machine learning backends
+transformers>=4.35.0
+torch>=2.1.0
+sentence-transformers>=2.2.2
